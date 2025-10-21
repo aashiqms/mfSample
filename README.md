@@ -1,10 +1,9 @@
-# Pruebas Microfrontends
+# Microfrontends Tests
 
-Cada folder tiene un shel y remoto en la version de Angular, a20 -> Angular 20
+Each folder contains a shell and a remote for the Angular version (a20 -> Angular 20).
 
-iniciar:
+Start:
 
-- a20/shell: este se puede ver en localhost:4200
-- a20/mf-users: este se puede ver en localhost:4201
-- a19/mf-users19: este se puede ver en localhost:4202
-
+- a20/shell: available at localhost:4200
+- a20/mf-users: available at localhost:4201
+- a19/mf-users19: available at localhost:4202

@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    "angular.ng-template",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "aaron-bond.better-comments",
+    "streetsidesoftware.code-spell-checker",
+    "vunguyentuan.vscode-css-variables",
+    "bradlc.vscode-tailwindcss",
+    "vitest.explorer",
+    "fluidattacks.fluidattacks"
+  ]
+}

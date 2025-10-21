@@ -5,8 +5,7 @@
     "types": []
   },
   "include": [
-    "src/**/*.ts",
-    "src\\environments\\environment"
+    "src/**/*.ts"
   ],
   "exclude": [
     "src/**/*.spec.ts"

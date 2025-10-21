@@ -12,7 +12,11 @@
       "architect": {
         "build": {
           "builder": "@angular-architects/native-federation:build",
-          "options": {},
+          "options": {
+            "styles": [
+              "src/custom-theme.scss"
+            ]
+          },
           "configurations": {
             "production": {
               "target": "shell:esbuild:production"
